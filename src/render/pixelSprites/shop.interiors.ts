@@ -112,7 +112,7 @@ function racks(ctx: CanvasRenderingContext2D, look: ShopLook, g: ShopGeom): void
     }
   }
   const fx = x + Math.round(w * 0.58);
-  box(fx, fy - 4, 18, 4, "#8C6E50"); // folded-shirt table
+  box(fx, fy - 4, 18, 4, "#8198AD"); // folded-shirt table
   for (let k = 0; k < 3; k++) F(fx + 2 + k * 6, fy - 8, 4, 4, good(look, k)); // folded shirts
   const mx = x + w - 18;
   F(mx, fy - 2, 7, 2, "#C8C8C8"); // plinth

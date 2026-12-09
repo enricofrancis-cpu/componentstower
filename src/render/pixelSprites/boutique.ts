@@ -38,10 +38,10 @@ export const BOUTIQUE_LOOKS: Record<string, BoutiqueLook> = {
   Florist: { wall: "#E8F0E0", floor: "#C8B89A", accent: "#E86A8A", trade: "florist" },
   Barber: { wall: "#E0E4EC", floor: "#8A6E50", accent: "#C0392B", trade: "barber" },
   "Phone Repair": { wall: "#DCE4EC", floor: "#B0B4BC", accent: "#3AC0E0", trade: "phone" },
-  Vintage: { wall: "#EBE0D0", floor: "#9A7A5A", accent: "#A85A8C", trade: "vintage" },
+  Vintage: { wall: "#E5EFF8", floor: "#8BA2B8", accent: "#396CAF", trade: "vintage" },
   Tattoo: { wall: "#2A2A32", floor: "#3A3A42", accent: "#C83A5A", trade: "tattoo" },
   "Record Store": { wall: "#E4DAC8", floor: "#6A5A48", accent: "#E08A3A", trade: "records" },
-  Gallery: { wall: "#F0EEE8", floor: "#C4BCB0", accent: "#4A6A9A", trade: "gallery" },
+  Gallery: { wall: "#F1F8FC", floor: "#B5C9D9", accent: "#2499B6", trade: "gallery" },
 };
 
 /** A stable per-room seed from GEOGRAPHY (floor, x), so the figures and prop
@@ -50,7 +50,7 @@ function figureSeed(u: Pick<RenderUnit, "floor" | "x">): number {
   return (u.floor * 131 + u.x * 17) >>> 0;
 }
 
-const GARMENT_HUES = ["#C0506A", "#4A7AA8", "#5AA868", "#D8A03A", "#8A5AB0", "#D06A3A"];
+const GARMENT_HUES = ["#28476A", "#4A8AC8", "#9ADCD5", "#D9E8F4", "#9B9ED1", "#71869E"];
 const BLOOM_HUES = ["#E85A7A", "#F0A030", "#E0D040", "#C060A0", "#F07050"];
 
 /** The fascia band: the shared anchor shape. A colored shopfront sign strip with

@@ -100,11 +100,11 @@ export function titleSceneTemplate(): TemplateResult {
 
 /** The VERTICO/POLIS wordmark and the tagline under it. */
 export function wordmarkTemplate(): TemplateResult {
-  return html`<svg class="splash-word" viewBox="0 0 400 66" role="img" aria-label="Verticopolis">
-      <text x="194" y="52" text-anchor="middle" textLength="380" lengthAdjust="spacingAndGlyphs"><tspan class="a">VERTICO</tspan><tspan class="b">POLIS</tspan></text><text class="tm" x="386" y="24">™</text>
+  return html`<svg class="splash-word" viewBox="0 0 400 66" role="img" aria-label="Enrico Tower">
+      <text x="194" y="52" text-anchor="middle" textLength="380" lengthAdjust="spacingAndGlyphs"><tspan class="a">ENRICO </tspan><tspan class="b">TOWER</tspan></text>
     </svg>
-    <svg class="splash-tag" viewBox="0 0 360 20" role="img" aria-label="the vertical metropolis">
-      <text x="180" y="15" text-anchor="middle" textLength="330" lengthAdjust="spacingAndGlyphs">THE VERTICAL METROPOLIS</text>
+    <svg class="splash-tag" viewBox="0 0 360 20" role="img" aria-label="Enrico Francis edition">
+      <text x="180" y="15" text-anchor="middle" textLength="330" lengthAdjust="spacingAndGlyphs">ENRICO FRANCIS EDITION</text>
     </svg>`;
 }
 

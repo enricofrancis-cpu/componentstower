@@ -118,8 +118,8 @@ export function drawLobbyTile(
   // the sky lobbies.
   if (ground) {
     const g = ctx.createLinearGradient(0, y0, 0, floorTop);
-    g.addColorStop(0, "#F1E8CE");
-    g.addColorStop(1, "#E3D7B3");
+    g.addColorStop(0, "#E5F4FA");
+    g.addColorStop(1, "#B9D5E6");
     ctx.fillStyle = g;
     ctx.fillRect(x0, y0, ww, floorTop - y0);
     // Faint warm veins so the marble reads polished, not flat.
@@ -130,7 +130,7 @@ export function drawLobbyTile(
     // Muted warm stone reveal around the glass. Darker and warmer than the old
     // near-white stone so the sky lobby sits in the same tonal family as the
     // offices and hotels around it, instead of glaring as a bright band at night.
-    ctx.fillStyle = "#C4BCA8";
+    ctx.fillStyle = "#AFC6D5";
     ctx.fillRect(x0, y0, ww, floorTop - y0);
     // A tall skyline window that recedes into the wall: dark warm glass at night
     // with only sparse, dim city lights (not a bright blue band), a muted day sky
@@ -140,9 +140,9 @@ export function drawLobbyTile(
 
   // Gilded cornice along the ceiling (identical on every variant so the top
   // line reads as one continuous concourse).
-  ctx.fillStyle = "#C9A24B";
+  ctx.fillStyle = "#A5B9D0";
   ctx.fillRect(x0, y0, ww, 3);
-  ctx.fillStyle = "#8A7430";
+  ctx.fillStyle = "#617D9C";
   ctx.fillRect(x0, y0 + 3, ww, 1);
 
   lobbyFloor(ctx, x0, ww, y0 + hh, ground);
@@ -188,31 +188,31 @@ export function lobbyFloor(
   ground: boolean,
 ): void {
   const floorTop = bottom - 5;
-  ctx.fillStyle = ground ? "#DCD2B8" : "#CBC3B0";
+  ctx.fillStyle = ground ? "#BCD3E1" : "#A9C1D0";
   ctx.fillRect(x0, floorTop, ww, 5);
-  ctx.fillStyle = ground ? "#F0E8D0" : "#D8D2C2";
+  ctx.fillStyle = ground ? "#EDF8FF" : "#D5E8F1";
   ctx.fillRect(x0, floorTop, ww, 1);
-  ctx.fillStyle = ground ? "#8F7A48" : "#8A7E64";
+  ctx.fillStyle = ground ? "#68839A" : "#678092";
   ctx.fillRect(x0, bottom - 1, ww, 1);
   if (ground) {
-    ctx.fillStyle = "#9A2E38";
+    ctx.fillStyle = "#276DB0";
     ctx.fillRect(x0, bottom - 4, ww, 3);
-    ctx.fillStyle = "#B84450";
+    ctx.fillStyle = "#40A1CC";
     ctx.fillRect(x0, bottom - 4, ww, 1);
-    ctx.fillStyle = "#D9B356";
+    ctx.fillStyle = "#C2D9EA";
     ctx.fillRect(x0, bottom - 5, ww, 1);
   }
 }
 
 /** Fluted column, cornice to floor, with a gold capital and base. */
 export function fluteColumn(ctx: CanvasRenderingContext2D, cx: number, y0: number, hh: number, ground: boolean): void {
-  ctx.fillStyle = ground ? "#F1E8CE" : "#E4EAF2";
+  ctx.fillStyle = ground ? "#E5F4FA" : "#E4EAF2";
   ctx.fillRect(cx - 1, y0 + 5, 3, hh - 12);
   ctx.fillStyle = "rgba(255,255,255,0.6)"; // fluted highlight
   ctx.fillRect(cx - 1, y0 + 5, 1, hh - 12);
   ctx.fillStyle = ground ? "rgba(105,90,55,0.4)" : "rgba(70,85,110,0.4)";
   ctx.fillRect(cx + 1, y0 + 5, 1, hh - 12);
-  ctx.fillStyle = "#C9A24B"; // gold capital + base
+  ctx.fillStyle = "#A5B9D0"; // gold capital + base
   ctx.fillRect(cx - 2, y0 + 3, 5, 2);
   ctx.fillRect(cx - 2, y0 + hh - 7, 5, 2);
 }
@@ -292,7 +292,7 @@ export function consolePanel(
     if (panelB > panelT) {
       ctx.fillStyle = "rgba(105,90,55,0.16)"; // recess shadow
       ctx.fillRect(panelL, panelT, panelW, panelB - panelT);
-      ctx.fillStyle = "#C9A24B"; // gold panel trim
+      ctx.fillStyle = "#A5B9D0"; // gold panel trim
       ctx.fillRect(panelL, panelT, panelW, 1);
       ctx.fillRect(panelL, panelB - 1, panelW, 1);
       ctx.fillRect(panelL, panelT, 1, panelB - panelT);
@@ -341,7 +341,7 @@ export function consolePanel(
 
 /** Chandelier: gold tiers on a chain, aglow after dark. */
 export function chandelier(ctx: CanvasRenderingContext2D, cx: number, y0: number, lit: boolean, ww: number): void {
-  ctx.fillStyle = "#8A7430";
+  ctx.fillStyle = "#617D9C";
   ctx.fillRect(cx, y0 + 3, 1, 3); // chain
   ctx.fillStyle = lit ? "#FFD76B" : "#C8A343";
   ctx.fillRect(cx - 2, y0 + 6, 5, 2);
@@ -372,7 +372,7 @@ export function planter(ctx: CanvasRenderingContext2D, cx: number, floorTop: num
 
 /** Wall sconce, warm when the evening lights come on. */
 function sconce(ctx: CanvasRenderingContext2D, cx: number, y0: number, lit: boolean): void {
-  ctx.fillStyle = "#C9A24B";
+  ctx.fillStyle = "#A5B9D0";
   ctx.fillRect(cx - 1, y0 + 12, 3, 1);
   ctx.fillStyle = lit ? "#F8E2B4" : "#8A7A5C";
   ctx.fillRect(cx, y0 + 10, 1, 2);
@@ -384,7 +384,7 @@ function sconce(ctx: CanvasRenderingContext2D, cx: number, y0: number, lit: bool
 
 /** Framed print between the sky-lobby windows. */
 export function framedPrint(ctx: CanvasRenderingContext2D, cx: number, y0: number): void {
-  ctx.fillStyle = "#8A7430";
+  ctx.fillStyle = "#617D9C";
   ctx.fillRect(cx - 2, y0 + 9, 5, 7);
   ctx.fillStyle = "#B9CADB";
   ctx.fillRect(cx - 1, y0 + 10, 3, 5);

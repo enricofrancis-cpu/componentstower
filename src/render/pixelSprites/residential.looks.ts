@@ -15,11 +15,11 @@
 /** Office walls: warm cream plaster (art bible pillar: cream or warm-gray, never
  *  cool blue-gray). Anchor is the canon `warmWall` cream; the lit/unlit read is
  *  carried by the downlights and the empty-at-night scrim, not a wall swap. */
-export const OFFICE_WALLS = ["#ECDFC2", "#ECDFC2", "#ECDCC0", "#E8E0C6", "#EEDCBE"];
+export const OFFICE_WALLS = ["#DCE9F3", "#DCE9F3", "#D9E5F5", "#D5ECF1", "#E2E7F5"];
 
 /** Condo walls: warm home plaster, anchor double-weighted, variants within 10
  *  per channel (variety comes from the three layouts, not the wall hue). */
-export const CONDO_WALLS = ["#C8A88C", "#C8A88C", "#C4A890", "#CCA688", "#C6AC90"];
+export const CONDO_WALLS = ["#A9BECD", "#A9BECD", "#A5BDCF", "#AEBCCA", "#A7C2D0"];
 
 /** Condo framed-picture subjects: the same frame slot, muted and hue-varied (a
  *  portrait, a cityscape, a landscape). These are picture contents, not a wall
@@ -30,17 +30,17 @@ export const CONDO_PICTURES = ["#7A5A44", "#7A5A44", "#5A6E7A", "#6E7A5A"];
 /** Hotel linen walls (single / double) and the suite's own warmer gold band, so
  *  the grade tell survives. Anchors double-weighted, variants within 10 per
  *  channel of each band's anchor. */
-export const HOTEL_WALLS = ["#D8C49A", "#D8C49A", "#DACA9E", "#DCC098"];
-export const SUITE_WALLS = ["#C8A86A", "#C8A86A", "#C4AC72", "#CCA462"];
+export const HOTEL_WALLS = ["#C7D9E8", "#C7D9E8", "#C9DDEB", "#C4D5E6"];
+export const SUITE_WALLS = ["#A8BDD9", "#A8BDD9", "#A4C1DC", "#ACB9D5"];
 
 /** Modern rental Studio walls: a soft warm greige, cooler and lighter than the
  *  condo's home plaster so a rented studio reads distinct from an owned condo.
  *  Anchor double-weighted, variants within 10 per channel; warm, never blue-gray. */
-export const STUDIO_WALLS = ["#C6B6A0", "#C6B6A0", "#C2B6A2", "#CAB49A", "#C4B89E"];
+export const STUDIO_WALLS = ["#BED1D9", "#BED1D9", "#BAD1DB", "#C2CFD5", "#BCD3D7"];
 
 /** Modern rental Apartment walls: a warm taupe, a touch richer than the Studio and
  *  distinct from the condo. Anchor double-weighted, variants within 10 per channel. */
-export const APARTMENT_WALLS = ["#CBAF95", "#CBAF95", "#C7AF99", "#CFAD91", "#C9B197"];
+export const APARTMENT_WALLS = ["#B4C4D8", "#B4C4D8", "#B0C4DC", "#B8C2D4", "#B2C6DA"];
 
 /** Rental framed-picture subjects (Studio & Apartment): muted, hue-varied like the
  *  condo pictures (a print, a photo, a plant poster), non-reserved. */

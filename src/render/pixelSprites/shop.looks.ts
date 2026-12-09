@@ -18,9 +18,9 @@ export interface ShopLook {
 }
 export const SHOP_LOOKS: Record<string, ShopLook> = {
   "Men's Clothing": {
-    awning: "#5A6E8C",
-    wall: "#ECEEF2",
-    goods: ["#3E4654", "#5A6E8C", "#6E5A4A", "#F4F0E4"],
+    awning: "#276CB5",
+    wall: "#E7F5FC",
+    goods: ["#182E48", "#5087B9", "#B6C8D9", "#F6FAFF"],
     interior: "racks",
   },
   "Pet Store": {
@@ -48,9 +48,9 @@ export const SHOP_LOOKS: Record<string, ShopLook> = {
     interior: "pharmacy",
   },
   Boutique: {
-    awning: "#9A5FB0",
-    wall: "#F5EFF7",
-    goods: ["#E8B8CC", "#C8A8E0", "#F0E0B8", "#F4F0E4"],
+    awning: "#23A9C2",
+    wall: "#E4F8FC",
+    goods: ["#D4E9F6", "#8C99D7", "#A4E6DE", "#F5FBFF"],
     interior: "boutique",
   },
   Electronics: {

@@ -1,5 +1,5 @@
 import type { RenderUnit } from "../renderModel";
-import { SHIRTS, closedShutter, person, shell, type RoomCtx } from "./common";
+import { closedShutter, person, shell, type RoomCtx } from "./common";
 import { SHOP_LOOKS } from "./shop.looks";
 import { drawShopInterior, drawShopSignage, type ShopGeom } from "./shop.interiors";
 import { layerBreak } from "./layers";
@@ -27,11 +27,11 @@ export function shop(d: RoomCtx, u: RenderUnit, x: number, y: number, w: number,
   // Subtype look (canon variant); unknown/undefined = the legacy generic shop
   // whose awning accent comes from the unit id (kept byte-identical).
   const look = u.subtype !== undefined ? SHOP_LOOKS[u.subtype] : undefined;
-  const floorY = shell(ctx, x, y, w, h, look?.wall ?? "#EFE9F5", "#C8BCD2");
+  const floorY = shell(ctx, x, y, w, h, look?.wall ?? "#E5F4FA", "#B5C9D9");
   // Striped awning, the retail anchor shape: every variety keeps the stripes,
   // and the accent is the variety's own so two Flower Shops match and a
   // variety reroll visibly changes the room.
-  const accent = look?.awning ?? SHIRTS[(u.id + 2) % SHIRTS.length];
+  const accent = look?.awning ?? ["#276CB5", "#269CB5", "#7896BD", "#51658A"][(u.id + 2) % 4];
   const band = Math.max(3, h * 0.14);
   for (let sx = x; sx < x + w; sx += 10) {
     ctx.fillStyle = Math.floor((sx - x) / 10) % 2 === 0 ? "#FFFFFF" : accent;
@@ -40,7 +40,7 @@ export function shop(d: RoomCtx, u: RenderUnit, x: number, y: number, w: number,
   if (look === undefined) {
     layerBreak(ctx); // the shell ends; the shelves and the shopper follow
     // Legacy generic shop: two shelves of colorful goods, kept verbatim.
-    const goods = ["#e85d5d", "#5db4e8", "#6bd47a", "#e8c14a", "#b07fe0", "#e88f4a"];
+    const goods = ["#243B5A", "#6DB4E1", "#9BE5D8", "#E6F3FF", "#A39BD7", "#6C8098"];
     for (let row = 0; row < 2; row++) {
       const ry = y + h * 0.34 + row * (h * 0.22);
       ctx.fillStyle = "#A98A6A";
@@ -79,6 +79,18 @@ export function shop(d: RoomCtx, u: RenderUnit, x: number, y: number, w: number,
     lit: d.lit,
   };
   drawShopSignage(ctx, geom, accent);
+  // EF pixel monogram within the existing fashion shop sign.
+  if ((u.subtype === "Men's Clothing" || u.subtype === "Boutique") && w >= 17) {
+    const px = Math.round(x + w / 2) - 4;
+    const py = awningBottom + 3;
+    const rows = ["1110111", "1000100", "1100110"];
+    ctx.fillStyle = "#F5FBFF";
+    for (let ry = 0; ry < rows.length; ry++) {
+      for (let rx = 0; rx < rows[ry].length; rx++) {
+        if (rows[ry][rx] === "1") ctx.fillRect(px + rx, py + ry, 1, 1);
+      }
+    }
+  }
   layerBreak(ctx); // the shell ends; the trade's fittings and customers follow
   drawShopInterior(ctx, look, geom);
 }

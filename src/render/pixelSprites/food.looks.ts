@@ -61,10 +61,10 @@ export const FASTFOOD_LOOKS: Record<string, FastFoodLook> = {
     interior: "parlor",
   },
   "Coffee Shop": {
-    band: "#6E4A32",
-    stripe: "#E8DCC8",
-    wall: "#E8DCC6",
-    floor: "#8A6A48",
+    band: "#287EAB",
+    stripe: "#E9F8FF",
+    wall: "#E3F3F5",
+    floor: "#83A2B7",
     floorStyle: "plain",
     interior: "cafe",
   },
@@ -112,8 +112,8 @@ export const FOODHALL_DEFAULT: RestaurantLook = {
 export const FOODHALL_LOOKS: Record<string, RestaurantLook> = {
   "Ramen Bar": { wall: "#5A2424", floor: "#3A1818", fixture: "lanterns", interior: "banquet" },
   "Taco Stand": { wall: "#7A5620", floor: "#4A3616", fixture: "ember", interior: "booths" },
-  "Bubble Tea": { wall: "#6A3A5A", floor: "#43243A", fixture: "chandelier", interior: "cloth" },
+  "Bubble Tea": { wall: "#406783", floor: "#284A68", fixture: "chandelier", interior: "cloth" },
   "Poke Bowl": { wall: "#245A54", floor: "#183A36", fixture: "none", interior: "sushi" },
   "Deli Counter": { wall: "#4A3A26", floor: "#332818", fixture: "lamps", interior: "pub" },
-  "Coffee Cart": { wall: "#7A5030", floor: "#523620", fixture: "chandelier", interior: "cloth" },
+  "Coffee Cart": { wall: "#5C8293", floor: "#365569", fixture: "chandelier", interior: "cloth" },
 };
